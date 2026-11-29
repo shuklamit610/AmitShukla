@@ -1,0 +1,20 @@
+Corrected Memory Benchmark: 8 GiB
+===================================
+
+CPU: minor
+simSeconds                                   0.076710                       # Number of seconds simulated (Second)
+simInsts                                     11670477                       # Number of instructions simulated (Count)
+system.cpu.numCycles                        153419501                       # Number of cpu cycles simulated (Cycle)
+system.mem_ctrls.dram.rank0.totalEnergy   43646365650                       # Total energy per rank (pJ) (Joule)
+system.mem_ctrls.dram.rank0.averagePower   568.980675                       # Core power per rank (mW) (Watt)
+system.mem_ctrls.dram.rank1.totalEnergy   43627839510                       # Total energy per rank (pJ) (Joule)
+system.mem_ctrls.dram.rank1.averagePower   568.739166                       # Core power per rank (mW) (Watt)
+
+CPU: timing
+simSeconds                                   0.079061                       # Number of seconds simulated (Second)
+simInsts                                     11670477                       # Number of instructions simulated (Count)
+system.cpu.numCycles                        158122350                       # Number of cpu cycles simulated (Cycle)
+system.mem_ctrls.dram.rank0.totalEnergy   45140640555                       # Total energy per rank (pJ) (Joule)
+system.mem_ctrls.dram.rank0.averagePower   570.958382                       # Core power per rank (mW) (Watt)
+system.mem_ctrls.dram.rank1.totalEnergy   45123153885                       # Total energy per rank (pJ) (Joule)
+system.mem_ctrls.dram.rank1.averagePower   570.737203                       # Core power per rank (mW) (Watt)
